@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../../../../Desktop/meteo_project/wamos"
+		},
+		{
+			"name": "WamosM",
+			"path": "../WamosM"
+		},
+		{
+			"name": "RP_2040",
+			"path": "."
+		}
+	],
+	"settings": {}
+}
